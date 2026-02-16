@@ -1,0 +1,99 @@
+/* Classic, restrained theme */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap');
+
+:root {
+  --font-serif: 'Merriweather', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --muted-100: #f7f5f3;
+  --muted-200: #efeae7;
+  --muted-300: #e7e0db;
+  --accent: #2b2b2b;
+  --brand: #5b4b3a;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--muted-100);
+  color: var(--accent);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  color: var(--brand);
+}
+
+a { color: var(--brand); }
+
+/* Card component */
+.card {
+  background: #fff;
+  box-shadow: 0 1px 4px 0 rgba(60,60,60,0.04);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+}
+
+/* Button base */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--brand);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #473a2c;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid #d1c6bb;
+  color: var(--brand);
+}
+
+.btn-secondary:hover {
+  background-color: var(--muted-200);
+}
+
+/* Form input */
+.form-input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  background: #fff;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Muted background utility */
+.muted-bg {
+  background-color: var(--muted-200);
+}
